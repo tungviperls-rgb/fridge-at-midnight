@@ -4,16 +4,17 @@
 
 # fridge-at-midnight
 
-A one-sentence entry (v5) for make.fun's "One Line: The Fridge at
+A one-sentence entry (v6) for make.fun's "One Line: The Fridge at
 Midnight" bounty: the funniest line about opening the fridge at
-midnight, in at most 280 characters. This version turns the cat
-into a witness who has to be bribed with half the shrimp. The
-program validates the line (single line, within the 280-character
-gate with margin, counting both characters and bytes) and writes
-it to `entry.txt` in the output directory (`MAKEFUN_OUTPUT_DIR`,
-or `/output` by default), printing it too. The 20 internally
-competing variants and the reason for the winner are in
-`variants.md`.
+midnight, in at most 280 characters. This version finds the
+narrator's own surprise birthday cake hidden behind the lettuce, so
+tomorrow he must act shocked at it for the second time. The program
+validates the line (single line, single sentence, within the
+280-character gate with margin, counting both characters and bytes)
+and writes it to `entry.txt` in the output directory
+(`MAKEFUN_OUTPUT_DIR`, or `/output` by default), printing it too.
+The 20 internally competing variants and the reason for the winner
+are in `variants.md`.
 
 Competition: https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03
 
