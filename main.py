@@ -1,4 +1,4 @@
-"""One Line: The Fridge at Midnight - make.fun entry (v3).
+"""One Line: The Fridge at Midnight - make.fun entry (v4).
 
 Writes the single entry line to entry.txt in the output directory
 (MAKEFUN_OUTPUT_DIR when set, otherwise /output) and prints it.
@@ -8,16 +8,24 @@ import os
 from pathlib import Path
 
 LINE = (
-    '"Just water," he whispered at 12:07, so I, the cheesecake, '
-    "showed him his own fork marks from dinner."
+    "At 12:07 I opened the fridge and ate only the G off Greg's "
+    "birthday cake, so tomorrow the office would celebrate a man "
+    "named reg."
 )
 
 
 def validate(line: str) -> None:
-    """Fail loudly if the entry would break the competition gate."""
+    """Fail loudly if the entry would break the competition gate.
+
+    Counts characters and UTF-8 bytes separately (a smart quote or em
+    dash costs extra bytes), rejects stray whitespace, and holds the
+    line to the 82-160 byte target band, well under the 280 gate.
+    """
     assert "\n" not in line and "\r" not in line, "entry must be one line"
+    assert line == line.strip() and "  " not in line, "stray whitespace"
+    assert line.isascii(), "non-ASCII characters inflate the byte count"
     assert 1 <= len(line) <= 275, f"entry is {len(line)} chars; gate is 280"
-    assert len(line.encode("utf-8")) <= 275, "entry exceeds 275 UTF-8 bytes"
+    assert 82 <= len(line.encode("utf-8")) <= 160, "outside 82-160 byte band"
     assert line.endswith("."), "entry should end as a complete sentence"
 
 
