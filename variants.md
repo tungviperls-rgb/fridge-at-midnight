@@ -1,34 +1,42 @@
-# Fridge at Midnight — V4 internal variants
+# Variants — fridge-at-midnight v5
 
-Brief: one funny English sentence about opening the fridge at midnight, gate ≤280 characters. Target 82–160 bytes. V4 needs a new mechanism, not a rewording of V3 (cheesecake narrating fork-mark evidence against a whispered "just water") or V2 (steak ramekin / dog's empty birthday bowl), and avoids V3's rejected mechanisms (door alarm, counted grapes, reload, legal entity, interrogation pickles, sauce bouncers, egg pentagram, reflection accomplice, soup archaeology).
+Gate: ≤280 characters. All variants are ASCII, so characters = bytes.
+Target band 82–160 bytes; margin ≥5 under the gate. Mechanisms avoid
+v1 (night-vision camera / string cheese), v2 (dog blowing out a candle
+on an empty steak ramekin), v3 (cheesecake fork marks vs "just water"),
+and v4 (eating the G off Greg's cake).
 
-Scoring (internal, /20): concrete scene (5) + reversing twist (5) + specific detail/evidence (5) + punch and brevity (5). Bytes/chars counted with Python `len(s.encode("utf-8"))` / `len(s)`; all 18 sit inside 82–160 bytes with wide margin under the 280 gate.
+| # | Mechanism | Chars | Bytes | Line |
+|---|-----------|-------|-------|------|
+| 1 | Cat witness bribed | 118 | 118 | At 12:08 the fridge light caught me with one shrimp; my cat sat up like a witness, so she accepted half as hush money. |
+| 2 | Dad as fellow burglar | 128 | 128 | At 12:18 I found Dad's hidden chocolate behind the kale; he caught me at 12:19 and split it like two burglars dividing the loot. |
+| 3 | Baby monitor orders cheese | 129 | 129 | At 12:03 I whispered 'just looking' into the fridge; the baby monitor answered, 'Daddy, bring cheese,' and my diet lost the vote. |
+| 4 | Note from past self / emergency bacon | 119 | 119 | I opened the fridge at 12:06 and found my own note: 'Future you says no.' Past me had hidden emergency bacon behind it. |
+| 5 | Silent election for chicken leg | 108 | 108 | At 12:12 the fridge light exposed me, my brother, and one chicken leg; we held a silent election and I lost. |
+| 6 | Identity theft via food label | 120 | 120 | At 12:07 I opened the fridge for water; my roommate's lasagna said 'DO NOT TOUCH, Dave,' so I became Dave until morning. |
+| 7 | Smart fridge snitches to trainer | 124 | 124 | My smart fridge logged 'midnight snack' at 12:06 and emailed my trainer; I unplugged it, so now we are both hiding evidence. |
+| 8 | Ice maker applause / dishes penalty | 105 | 105 | At 12:20 the ice maker dropped 3 cubes like applause, and my wife called from bed, 'Encore means dishes.' |
+| 9 | Jar lid summons neighbor | 114 | 114 | At 12:11 I reached for one olive; the jar lid popped so loud my neighbor knocked and asked if we were celebrating. |
+| 10 | Expiry-date rescue logic | 121 | 121 | I opened the fridge at midnight to check the milk; it expired tomorrow, so technically breakfast needed rescuing tonight. |
+| 11 | Leftovers set boundaries / soup moves | 116 | 116 | At 12:01 I told the leftovers 'we need boundaries'; the 9-day soup moved first, so I closed the door and let it win. |
+| 12 | Apologizing to distant Grandma | 111 | 111 | The fridge door sighed at 12:14, Grandma's soup stared back, and I apologized to a woman asleep 400 miles away. |
+| 13 | Sleepwalking wife steals sandwich | 110 | 110 | My wife sleepwalked to the fridge at 12:13, took my sandwich, and left me the pickle I always pretend to like. |
+| 14 | Condiment lineup interrogation | 114 | 114 | At 12:16 I opened the fridge for water; 14 condiment bottles stood in front, so the mustard got interviewed first. |
+| 15 | Fridge knows the lie | 104 | 104 | At 12:10 I promised the fridge 'last time'; it lit up Tuesday's leftovers, and we both knew I was lying. |
+| 16 | Standing-up calories = cardio | 94 | 94 | At 12:04 I ate the last slice standing up, so by house rules it counted as cardio, not dinner. |
+| 17 | Dad already ate yours | 107 | 107 | At 12:12 I found Dad's last pork chop; he whispered from the hallway, 'Take it, I already ate yours at 11.' |
+| 18 | Diet app counts light flicker | 109 | 109 | I opened the fridge at midnight and the light flickered twice; my diet app counted it as two separate visits. |
+| 19 | Sunday meatloaf note / pudding falls | 115 | 115 | At 12:15 I reached for celery; Mom's meatloaf wore a note saying 'For Sunday,' so Saturday's pudding took the fall. |
+| 20 | Granola as character witness | 114 | 114 | At 12:09 I chose the yogurt my trainer would approve of, then added 6 spoonfuls of granola as a character witness. |
 
-| # | Variant | Bytes | Chars | Scene | Twist | Specific | Punch | Total | Verdict |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 1 | At 12:07 I opened the fridge and ate only the G off Greg's birthday cake, so tomorrow the office would celebrate a man named reg. | 129 | 129 | 5 | 5 | 5 | 5 | 20 | WINNER |
-| 2 | I opened the fridge at 12:09 for a midnight snack and found my dirty plate already in the sink; sleep-me had eaten first and left me the dishes. | 144 | 144 | 5 | 5 | 4 | 4 | 18 | Runner-up |
-| 3 | I opened the fridge at 12:04 for the ham, and my wife's note on it already said 'Put it back, Dave' — she wrote it before I even got hungry. | 142 | 140 | 5 | 5 | 5 | 3 | 18 | Note-on-food trope is familiar; punch lands soft |
-| 4 | The fridge seal popped at 12:08, and my dog arrived to collect the cheese tax he has charged me every night since 2021. | 119 | 119 | 5 | 4 | 5 | 4 | 18 | Warm and specific, but "cheese tax" is a known meme beat |
-| 5 | I ate Thursday's labeled lunch at 12:03 on Wednesday, so now I owe a sandwich to a man I have not become yet. | 109 | 109 | 4 | 5 | 4 | 4 | 17 | Clever time-debt, scene thinner than winner |
-| 6 | At 12:11 I ate ham, cheese, and bread separately over the sink and called it a deconstructed sandwich, like a chef with no witnesses. | 133 | 133 | 5 | 4 | 4 | 4 | 17 | Good voice, twist is a label not a reversal |
-| 7 | I ate the lasagna standing in the fridge light at 12:05, because food eaten without a chair is legally just browsing. | 117 | 117 | 5 | 4 | 3 | 5 | 17 | Punchy loophole, but "legally" echoes V3's rejected legal-entity line |
-| 8 | At 12:10 I added 'more cheesecake' to the fridge-door list in my wife's handwriting, my third forgery this week. | 112 | 112 | 5 | 4 | 5 | 3 | 17 | Forgery detail strong, ending counts instead of reversing |
-| 9 | I opened the smart fridge at 12:06 for cake, and my phone buzzed: 'Door opened. Cake removed. Wife notified.' | 109 | 109 | 5 | 4 | 4 | 4 | 17 | Tech-snitch overlaps V3's rejected door-alarm mechanism |
-| 10 | At 12:02 I opened the fridge to check the light still worked, and stayed to verify the cheese with my mouth. | 108 | 108 | 4 | 4 | 3 | 4 | 15 | Pretext gag, no evidence or named detail |
-| 11 | The leftovers were all marked unread since Tuesday, so at 12:13 I opened the fridge and marked every one of them read. | 118 | 118 | 4 | 3 | 4 | 3 | 14 | Inbox metaphor needs a beat too long to land |
-| 12 | I came to the fridge at midnight for water and left holding a chicken leg like a caveman who had just invented fire. | 116 | 116 | 4 | 3 | 3 | 4 | 14 | Image funny, simile does the work instead of a twist |
-| 13 | At 12:15 the crisper held only condiments, so I drank a spoonful of ranch and called it a very small soup course. | 113 | 113 | 5 | 3 | 4 | 3 | 15 | Condiment-only fridge echoes V3's sauce-bouncer reject |
-| 14 | I whispered 'anyone awake?' into the fridge at 12:01, and the baby monitor answered with my wife asking for ice cream. | 118 | 118 | 5 | 4 | 4 | 3 | 16 | Wife-accomplice beat already used in V3 rejects |
-| 15 | At 12:12 I counted cheese slices instead of sheep, ate my counting aids, and slept like a man with no evidence. | 111 | 111 | 4 | 4 | 3 | 4 | 15 | Two gags compete; neither gets a specific anchor |
-| 16 | I opened the fridge at 12:05 and apologized to tomorrow's breakfast for the man it was about to meet. | 101 | 101 | 4 | 3 | 2 | 4 | 13 | Mood line, no concrete evidence |
-| 17 | The fridge hummed in B-flat at 12:14, so I ate the pudding in rhythm and called it our nightly duet. | 100 | 100 | 4 | 2 | 4 | 3 | 13 | Charming, no reversal |
-| 18 | At 12:09 I found my car keys chilling beside the milk, proof that sleep-me also runs errands without telling me. | 112 | 112 | 5 | 4 | 4 | 3 | 16 | Same sleep-me mechanism as #2, weaker payoff (keys vs dishes) |
+## Winner: #1 (118 chars / 118 bytes)
 
-## Winner
-
-Variant 1: At 12:07 I opened the fridge and ate only the G off Greg's birthday cake, so tomorrow the office would celebrate a man named reg.
-
-Why it beats V3: V3's strength was a lie reversed by physical evidence; V4 keeps the evidence discipline but changes the crime and the voice. The narrator's restraint ("only the G") is the setup, the named victim and tomorrow's office party are the specific stakes, and the reversal lands on the final word — a whole man renamed "reg" by one bite. It is a single visual scene a pairwise judge can picture instantly, it does not reuse the food-narrator or "just water" lie, and at 129 bytes/chars it sits mid-target with 151 characters of margin under the gate.
-
-Runner-up: variant 2 (sleep-me ate first and left the dishes, 144 bytes) — the strongest pure reversal, but it needs two clauses of setup and the payoff is a chore rather than a renamed man; in a head-to-head the cake line is shorter, more visual, and its last word is the joke.
+One concrete scene (fridge light, 12:08, one shrimp), a second
+character who causes the consequence (the cat sitting up as a
+witness), a specific time and quantity, and a short reversing closer
+("hush money" — the witness is bribed with half the evidence). It
+lands in a single read, needs no setup, and the image is instantly
+visual for a pairwise judge. Runners-up: #2 (Dad burglars, warmer but
+slower to the twist) and #3 (baby monitor, funny but needs a parent
+to fully land). #6 is close to label/name-food territory used before,
+so it was cut despite a good closer.
