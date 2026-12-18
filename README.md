@@ -4,10 +4,12 @@
 
 # fridge-at-midnight
 
-A one-sentence entry for make.fun's "One Line: The Fridge at Midnight"
-bounty: the funniest line about opening the fridge at midnight, in at
-most 280 characters. The program writes the line to `entry.txt` in the
-output directory (`MAKEFUN_OUTPUT_DIR`, or `/output` by default).
+A one-sentence entry (v2) for make.fun's "One Line: The Fridge at
+Midnight" bounty: the funniest line about opening the fridge at
+midnight, in at most 280 characters. The program validates the line
+(single line, 1–280 characters, at most 280 UTF-8 bytes) and writes it
+to `entry.txt` in the output directory (`MAKEFUN_OUTPUT_DIR`, or
+`/output` by default).
 
 Competition: https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03
 
