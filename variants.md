@@ -1,62 +1,34 @@
-# Fridge at Midnight v2 — internal variants (gate: entry.txt 1–280 characters)
+# Fridge at Midnight — V3 internal variants
 
-Scoring: one scene + one reversing twist at the end, at least two specific
-details (name / number / evidence), insider first-person voice, length is a
-ceiling not a target (aim 82–170 bytes, count bytes AND characters, stay
-under gate − 5). All angles are new versus v1: no security camera, no sticky
-notes, no judging fridge, no past-me/future-me, and none of v1's other
-scenes (labeled lasagna, cheese drawer, sock-drawer fork, ham alibi, kale,
-sink pizza, wife's text, yogurt spoon, dentist list, name-tag wings,
-interrogation, humming fridge, olive suspect, fork-in-pie).
+Brief: one funny English sentence about opening the fridge at midnight, gate ≤280 characters. Target 82–160 bytes. V3 needs a new premise/mechanism, not a rewording of V2.
 
-1. At 12:26 I ate the tiny steak in the ramekin; at breakfast our dog got a birthday candle in an empty bowl.
-   - WINNER: exact time + ramekin set up an innocent snack, then the last
-     image reverses it — the steak was the dog's birthday dinner, and the
-     candle in the empty bowl is evidence nobody has to explain. 106 bytes /
-     106 characters, well under gate − 5.
-2. At 12:31 I ate what I thought was chocolate pudding; my son's science-fair volcano now has no lava and a very honest label.
-   - RUNNER-UP: mistaken-identity twist with a concrete victim; "very honest
-     label" is a beat softer than the winner's candle image. 123 bytes /
-     123 characters.
-3. At 12:09 I opened the fridge for water and found my surprise birthday cake, so now I have to act shocked at 6 p.m. with frosting on my chin.
-   - Good evidence detail, but the payoff is a future performance rather
-     than a reversal that has already landed.
-4. At 12:41 the fridge alarm beeped so long my neighbor knocked, holding two forks and asking if the lasagna was still warm.
-   - Warm, visual, fresh; needs the reader to supply why he knew, which
-     costs a half-beat of punch.
-5. At 12:45 I ate the hotel minibar Snickers, then spent $18 learning that replacing it with a gas-station one still counts as opening it twice.
-   - Specific price and a clean logic twist; minibar drifts from the home
-     fridge scene the prompt implies.
-6. At 12:16 I ate a forkful of our frozen wedding-cake top tier; our first anniversary is in June, and now it has a bite-shaped spoiler.
-   - "Bite-shaped spoiler" is a strong closer; the June detail delays the
-     laugh slightly.
-7. At 12:37 I ate the last slice of pie and replaced it with a printed photo of pie; by breakfast, Dad was trying to microwave the evidence.
-   - Funny visual, but it is a two-step cover-up chain instead of one scene.
-8. At 12:28 I finished the tiramisu, and our smart fridge quietly added two more to the grocery list, like it knows me better than my therapist.
-   - Smart-fridge angle is fresh; the therapist closer is a familiar joke
-     shape. Cut.
-9. At 12:20 I opened the fridge and found our cat already sitting in front of it; apparently midnight snack is now a standing appointment.
-   - Cute and economical, but the reversal is mild — nothing is lost.
-10. At 12:14 I ate the last brownie; by morning the fridge magnets spelled DAD DID IT, and my six-year-old was accepting a bribe of pancakes.
-    - Great evidence gag, but two payoffs (magnets + bribe) split the laugh.
-11. During the blackout at 12:10, I opened the fridge out of habit and the light came on, which is how I learned we'd bought a generator just for leftovers.
-    - Nice habit detail; the generator reveal explains more than it surprises.
-12. At 12:19 I ate the meatloaf marked Tuesday; it is now Friday, and my stomach has scheduled the consequences for my 9 a.m. presentation.
-    - Date evidence works; the gross-out payoff is predictable.
-13. At 12:33 I went for pickles and found a ring box hidden in the butter dish, so I practiced my shocked face in the fridge light before she could ask.
-    - Sweet reversal of who proposes; "practiced my shocked face" is softer
-      than a concrete consequence.
-14. At 12:15, nine hours before my wedding-dress fitting, I ate the cheesecake and decided to blame the zipper in advance.
-    - Clear stakes and number; blaming the zipper is a known closer.
-15. At 12:52 I ate Friday's marathon meal-prep chicken on Monday night, so somewhere out there is a very confused, very hungry Thursday.
-    - Time-travel-of-lunch logic is playful but needs a beat to parse.
-16. At 12:18 I ate the little tasting spoon of sauce my chef roommate was saving for a critic; she now calls me her harshest review.
-    - Insider detail is specific; "harshest review" lands as a label rather
-      than a scene reversal.
+Scoring (internal, /20): concrete scene (5) + reversing twist (5) + specific detail/evidence (5) + punch and brevity (5).
 
-Winner: variant 1 — it beats v1's camera reveal with a fresher, warmer
-reversal: instead of being caught by technology, the narrator is caught by
-a birthday candle in an empty dog bowl. One scene, first-person insider
-voice, three specific details (12:26, ramekin, birthday candle), twist in
-the final image, 106 bytes / 106 characters (gate 280, margin 174).
-Runner-up: variant 2 (science-fair volcano), 123 bytes / 123 characters.
+| # | Variant | Scene | Twist | Specific | Punch | Total |
+|---|---|---:|---:|---:|---:|---:|
+| 1 | "Just water," he whispered at 12:07, so I, the cheesecake, showed him his own fork marks from dinner. | 5 | 5 | 5 | 4 | 19 |
+| 2 | At 12:07 I opened the fridge "just for water," and its 60-second door alarm announced to the house that I had been lying. | 5 | 5 | 4 | 4 | 18 |
+| 3 | I opened the fridge at midnight for one grape; my wife had counted all 14, so now I was doing math in my underwear. | 5 | 4 | 5 | 4 | 18 |
+| 4 | At 12:03 I opened the fridge for the third time, hoping new content had loaded; the same pickles were still on season one. | 4 | 4 | 4 | 4 | 16 |
+| 5 | I promised tomorrow-me the last slice of cake, but midnight-me opened the fridge and declared himself a separate legal entity. | 4 | 5 | 3 | 4 | 16 |
+| 6 | The fridge light came on like an interrogation lamp, so I confessed everything to a jar of pickles dated March 9. | 5 | 3 | 4 | 4 | 16 |
+| 7 | I opened the fridge at 12:11 and found 11 sauces guarding no food, like bouncers outside a club that had closed in 2023. | 5 | 4 | 4 | 3 | 16 |
+| 8 | The crisper drawer squeaked at 12:09, and my wife called from bed, "While you're committing the crime, bring me cheese." | 5 | 4 | 4 | 4 | 17 |
+| 9 | I opened the fridge for celery at midnight; the celery said nothing, but the ranch dressing was already wearing my name. | 4 | 4 | 3 | 3 | 14 |
+| 10 | At 12:14 I put the empty pickle jar back on the shelf so tomorrow-me would discover the crime scene and suspect a stranger. | 5 | 4 | 4 | 3 | 16 |
+| 11 | I ate one of the six breakfast eggs at midnight, then arranged the other five like they had always been a pentagram. | 5 | 4 | 5 | 3 | 17 |
+| 12 | When I opened the fridge at 12:06, its hum stopped, and every leftover turned to listen to my excuse. | 4 | 3 | 4 | 4 | 15 |
+| 13 | The man reflected in the fridge door was also holding cheese at 12:08; we agreed neither of us would tell my wife. | 5 | 4 | 4 | 4 | 17 |
+| 14 | I opened the fridge for ice at midnight and found one cube left, sitting alone like it had survived a shipwreck. | 4 | 3 | 4 | 4 | 15 |
+| 15 | A Tupperware labeled "soup?" from November 28 opened at midnight before I did, which felt like a warning from archaeology. | 5 | 4 | 5 | 3 | 17 |
+| 16 | I unwrapped one cheese slice at 12:10, and the plastic made more noise than the smoke alarm we tested on Sunday. | 5 | 3 | 5 | 3 | 16 |
+| 17 | The milk expired tomorrow, so at midnight I drank it standing up, like a hero defusing a very small dairy bomb. | 4 | 3 | 4 | 4 | 15 |
+| 18 | I opened the fridge at 12:12 for a snack and found the leftovers arranged by date, each one older and more judgmental than the last. | 4 | 3 | 3 | 3 | 13 |
+
+## Winner
+
+Variant 1: "Just water," he whispered at 12:07, so I, the cheesecake, showed him his own fork marks from dinner.
+
+Why it beats V2: a completely new mechanism — the food itself narrates and produces physical evidence. The lie ("Just water") is reversed in the final clause by the fork marks, the scene is pinned to 12:07, and the object voice is more distinctive in a pairwise matchup than a standard first-person snack confession. It is also shorter and lands its punchline on the last three words.
+
+Runner-up: variant 2 (the 60-second door alarm snitching to the house) — strong universal mechanism, but the alarm-as-informant beat is more familiar than the cheesecake producing evidence.

@@ -1,30 +1,32 @@
-"""One Line: The Fridge at Midnight — make.fun entry (v2).
+"""One Line: The Fridge at Midnight - make.fun entry (v3).
 
 Writes the single entry line to entry.txt in the output directory
-(MAKEFUN_OUTPUT_DIR when set, otherwise /output), as the competition
-rules require: UTF-8 text of 1 to 280 characters on a single line.
+(MAKEFUN_OUTPUT_DIR when set, otherwise /output) and prints it.
 """
 
 import os
 from pathlib import Path
 
 LINE = (
-    "At 12:26 I ate the tiny steak in the ramekin; at breakfast our dog "
-    "got a birthday candle in an empty bowl."
+    '"Just water," he whispered at 12:07, so I, the cheesecake, '
+    "showed him his own fork marks from dinner."
 )
 
 
+def validate(line: str) -> None:
+    """Fail loudly if the entry would break the competition gate."""
+    assert "\n" not in line and "\r" not in line, "entry must be one line"
+    assert 1 <= len(line) <= 275, f"entry is {len(line)} chars; gate is 280"
+    assert len(line.encode("utf-8")) <= 275, "entry exceeds 275 UTF-8 bytes"
+    assert line.endswith("."), "entry should end as a complete sentence"
+
+
 def main() -> None:
-    line = LINE.strip()
-    if "\n" in line or "\r" in line:
-        raise ValueError("entry line must be a single line")
-    if not 1 <= len(line) <= 280:
-        raise ValueError(f"entry line is {len(line)} characters; gate is 1-280")
-    if len(line.encode("utf-8")) > 280:
-        raise ValueError("entry line exceeds 280 bytes when UTF-8 encoded")
+    validate(LINE)
     output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     output_dir.mkdir(parents=True, exist_ok=True)
-    (output_dir / "entry.txt").write_text(line + "\n", encoding="utf-8")
+    (output_dir / "entry.txt").write_text(LINE + "\n", encoding="utf-8")
+    print(LINE)
 
 
 if __name__ == "__main__":
